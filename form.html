@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Access Form</title>
+  <style>
+    form {
+      font-size: large;
+      line-height: 1.8;
+    }
+    label {
+      display: inline-block;
+      width: 220px;
+    }
+    input, select {
+      padding: 5px;
+      font-size: 16px;
+    }
+    fieldset {
+      width: fit-content;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+  <fieldset>
+    <legend>Access Request Form</legend>
+    <form action="">
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName"><br>
+
+      <label for="password">Account Password</label>
+      <input type="password" id="password"><br>
+
+      <label for="city">Work Location</label>
+      <input type="text" id="city"><br>
+
+      <label for="webserver">Preferred Server</label>
+      <select id="webserver">
+        <option value=".net">.NET</option>
+        <option value="nodejs">Node.js</option>
+        <option value="php">PHP</option>
+        <option value="python">Python</option>
+      </select><br>
+
+      <p>Select your role in the system:</p>
+      <input type="radio" name="role" id="admin" value="Admin">
+      <label for="admin">Administrator</label><br>
+
+      <input type="radio" name="role" id="developer" value="Developer">
+      <label for="developer">Developer</label><br>
+
+      <input type="radio" name="role" id="manager" value="Manager">
+      <label for="manager">Manager</label><br>
+
+      <input type="radio" name="role" id="guest" value="Guest">
+      <label for="guest">Guest User</label><br>
+
+      <p>Grant access to the following services:</p>
+      <input type="checkbox" id="mail" value="mail">
+      <label for="mail">Email Service</label><br>
+
+      <input type="checkbox" id="payroll" value="payroll">
+      <label for="payroll">Payroll System</label><br>
+
+      <input type="checkbox" id="self_service" value="self_service">
+      <label for="self_service">Self-Service Portal</label><br>
+
+      <button type="submit">Submit</button>
+      <button type="reset">Clear</button>
+    </form>
+  </fieldset>
+</body>
+</html>
